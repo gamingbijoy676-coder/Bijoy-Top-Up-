@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bijoy Top Up | Website Demo</title>
+<style>
+:root{--bg:#0a1020;--panel:#121d32;--line:#2a3a56;--muted:#a9b8d0;--txt:#f5f7ff;--blue:#55d6ff;--purple:#8b7cff;--green:#42d49a;--red:#ff718b}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% 0,#20365b 0,transparent 30%),var(--bg);color:var(--txt);font-family:system-ui,"Noto Sans Bengali",sans-serif}.wrap{max-width:1100px;margin:auto;padding:18px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0 18px}.logo{font-weight:950;font-size:23px}.logo span{color:var(--blue)}.nav{display:flex;gap:8px;flex-wrap:wrap}.nav button,.btn{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:#17243b;color:var(--txt);cursor:pointer;font-weight:700}.nav button.active,.btn.primary{background:linear-gradient(90deg,#39c8ed,#8b7cff);color:#071323;border:0}.hero{padding:25px;border:1px solid #334969;border-radius:20px;background:linear-gradient(115deg,#1a3152,#1a203b 65%,#38264c);margin-bottom:17px}.eyebrow{font-size:12px;letter-spacing:1.4px;color:var(--blue);font-weight:800}.hero h1{font-size:clamp(27px,5vw,40px);margin:7px 0}.hero p,.muted{color:var(--muted);line-height:1.65}.layout{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:19px;margin-bottom:15px}.card h2{font-size:19px;margin:0 0 15px}.field{margin:12px 0}.field label{display:block;font-size:14px;color:#dce7fa;margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border:1px solid #405371;border-radius:10px;background:#0c1729;color:white;font:inherit}.packages{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.pkg{padding:13px;text-align:left;background:#172740;border:1px solid #3b506f;border-radius:12px;color:white;cursor:pointer}.pkg.active{border-color:var(--blue);box-shadow:0 0 0 2px #55d6ff25}.pkg b{display:block;font-size:16px}.pkg small{color:var(--muted)}.pay{display:flex;gap:10px;flex-wrap:wrap}.pay label{background:#172740;border:1px solid #3b506f;padding:12px;border-radius:11px;flex:1;min-width:130px}.notice{background:#392d1c;color:#ffe0a5;border:1px solid #76572e;border-radius:11px;padding:11px;font-size:12px;line-height:1.6;margin-top:12px}.summary{background:#0c1729;border-radius:11px;padding:13px;margin:13px 0}.sumrow{display:flex;justify-content:space-between;padding:5px 0;color:var(--muted)}.sumrow b{color:white}.btn.primary{width:100%;padding:13px;font-size:15px}.hidden{display:none!important}.status{padding:4px 8px;border-radius:20px;font-size:11px;background:#463a20;color:#ffdc93}.status.ok{background:#153c32;color:#8bf0c5}.tablewrap{overflow:auto}table{width:100%;border-collapse:collapse;min-width:570px}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);font-size:13px}th{color:#b9c9e2}.actions{display:flex;gap:6px;flex-wrap:wrap}.actions button{padding:7px 9px;border-radius:8px;border:1px solid var(--line);background:#1a2b45;color:white}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.stat{padding:13px;background:#0c1729;border:1px solid var(--line);border-radius:12px}.stat b{font-size:22px;display:block}.stat small{color:var(--muted)}.footer{text-align:center;color:#8190a8;font-size:12px;padding:12px}.toast{font-size:13px;color:#a5f0d1;margin-top:10px;min-height:20px}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.wrap{padding:13px}.stats{grid-template-columns:1fr 1fr}.hero{padding:20px}}
+</style>
+</head>
+<body><div class="wrap">
+<header class="top"><div class="logo">💎 BIJOY <span>TOP UP</span></div><nav class="nav"><button class="active" id="shopTab">কাস্টমার পেজ</button><button id="adminTab">অ্যাডমিন ডেমো</button></nav></header>
+<section id="shop">
+<div class="hero"><div class="eyebrow">GAME TOP-UP • BANGLADESH</div><h1>Free Fire Diamond Top Up</h1><p>প্যাকেজ বেছে নাও, Player ID দাও, তারপর অর্ডারের ডেমো তৈরি করো।</p></div>
+<div class="layout">
+<section class="card"><h2>১. Diamond প্যাকেজ</h2><div class="packages" id="packages">
+<button class="pkg active" data-name="25 Diamonds"><b>💎 25 Diamonds</b><small>মূল্য নির্ধারণ বাকি</small></button>
+<button class="pkg" data-name="50 Diamonds"><b>💎 50 Diamonds</b><small>মূল্য নির্ধারণ বাকি</small></button>
+<button class="pkg" data-name="115 Diamonds"><b>💎 115 Diamonds</b><small>মূল্য নির্ধারণ বাকি</small></button>
+<button class="pkg" data-name="240 Diamonds"><b>💎 240 Diamonds</b><small>মূল্য নির্ধারণ বাকি</small></button>
+</div>
+<h2 style="margin-top:23px">২. Player তথ্য</h2><div class="field"><label>Free Fire Player ID</label><input id="player" inputmode="numeric" placeholder="Player ID (ডেমোতে নমুনা ID)"></div>
+<div class="field"><label>যোগাযোগ (ঐচ্ছিক)</label><input id="contact" placeholder="ডেমোতে আসল নম্বর দিও না"></div>
+<h2 style="margin-top:22px">৩. পেমেন্ট পদ্ধতি</h2><div class="pay"><label><input type="radio" name="pay" value="বিকাশ" checked> <b style="color:#ff7da5">বিকাশ</b></label><label><input type="radio" name="pay" value="নগদ"> <b style="color:#5ce0a0">নগদ</b></label></div>
+<div class="field"><label>Transaction ID (শুধু ডেমো)</label><input id="trx" placeholder="নমুনা লিখো, আসল তথ্য নয়"></div>
+<div class="notice">ডেমো সতর্কতা: এখানে আসল টাকা পাঠাবে না, আসল Transaction ID বা ব্যক্তিগত তথ্য দেবে না। লাইভ পেমেন্টের জন্য অনুমোদিত মার্চেন্ট অ্যাকাউন্ট, নিরাপদ সার্ভার ও পেমেন্ট যাচাই ব্যবস্থা লাগবে।</div>
+</section>
+<aside class="card"><h2>অর্ডার সারাংশ</h2><div class="summary"><div class="sumrow"><span>প্যাকেজ</span><b id="sPkg">25 Diamonds</b></div><div class="sumrow"><span>মূল্য</span><b>পরে যোগ হবে</b></div><div class="sumrow"><span>পেমেন্ট</span><b id="sPay">বিকাশ</b></div></div>
+<button class="btn primary" id="create">ডেমো অর্ডার তৈরি করো</button><div class="toast" id="msg"></div><p class="muted" style="font-size:12px">এই নমুনা অর্ডার শুধু এই পেজের ডেমো অ্যাডমিন টেবিলে দেখা যাবে; কোনো সার্ভারে পাঠানো হবে না।</p></aside>
+</div></section>
+<section id="admin" class="hidden">
+<div class="hero"><div class="eyebrow">STORE MANAGEMENT PREVIEW</div><h1>Admin Dashboard</h1><p>এটি শুধু ইন্টারফেসের নমুনা। বাস্তব অ্যাডমিন লগইন, ডেটাবেস ও সার্ভার-সুরক্ষা এখনো যুক্ত করা হয়নি।</p></div>
+<div class="stats"><div class="stat"><b id="countAll">0</b><small>মোট ডেমো অর্ডার</small></div><div class="stat"><b id="countPending">0</b><small>অপেক্ষমাণ</small></div><div class="stat"><b id="countDone">0</b><small>সম্পন্ন</small></div></div>
+<div class="card" style="margin-top:15px"><h2>অর্ডার ম্যানেজমেন্ট</h2><div class="tablewrap"><table><thead><tr><th>Order</th><th>Player ID</th><th>প্যাকেজ</th><th>পেমেন্ট</th><th>স্ট্যাটাস</th><th>অ্যাকশন</th></tr></thead><tbody id="orders"><tr><td colspan="6" class="muted">এখনো কোনো ডেমো অর্ডার নেই।</td></tr></tbody></table></div><p class="muted" style="font-size:12px">Approve/Reject বাটনগুলো শুধু ডেমো স্ট্যাটাস বদলায়। বাস্তব ডেলিভারি করে না।</p></div>
+</section>
+<footer class="footer">© Bijoy Top Up • Prototype only • Live payment not enabled</footer>
+</div>
+<script>
+let chosen='25 Diamonds',orders=[],seq=1001;
+const $=id=>document.getElementById(id);
+function tab(which){$('shop').classList.toggle('hidden',which!=='shop');$('admin').classList.toggle('hidden',which!=='admin');$('shopTab').classList.toggle('active',which==='shop');$('adminTab').classList.toggle('active',which==='admin');}
+$('shopTab').onclick=()=>tab('shop');$('adminTab').onclick=()=>{tab('admin');render()};
+document.querySelectorAll('.pkg').forEach(b=>b.onclick=()=>{document.querySelectorAll('.pkg').forEach(x=>x.classList.remove('active'));b.classList.add('active');chosen=b.dataset.name;$('sPkg').textContent=chosen});
+document.querySelectorAll('input[name=pay]').forEach(r=>r.onchange=()=>$('sPay').textContent=r.value);
+$('create').onclick=()=>{let player=$('player').value.trim();if(!player){$('msg').textContent='প্রথমে Player ID ঘর পূরণ করো (ডেমো তথ্য ব্যবহার করো)।';return}
+let pay=document.querySelector('input[name=pay]:checked').value;orders.unshift({id:seq++,player,pack:chosen,pay,status:'অপেক্ষমাণ'});$('msg').textContent='ডেমো অর্ডার তৈরি হয়েছে। অ্যাডমিন ডেমো ট্যাবে দেখো।';$('player').value='';$('contact').value='';$('trx').value='';};
+function render(){ $('countAll').textContent=orders.length;$('countPending').textContent=orders.filter(o=>o.status==='অপেক্ষমাণ').length;$('countDone').textContent=orders.filter(o=>o.status==='সম্পন্ন').length;
+$('orders').innerHTML=orders.length?orders.map((o,i)=>`<tr><td>#${o.id}</td><td>${safe(o.player)}</td><td>${o.pack}</td><td>${o.pay}</td><td><span class="status ${o.status==='সম্পন্ন'?'ok':''}">${o.status}</span></td><td><div class="actions"><button onclick="setStatus(${i},'সম্পন্ন')">Approve</button><button onclick="setStatus(${i},'বাতিল')">Reject</button></div></td></tr>`).join(''):'<tr><td colspan="6" class="muted">এখনো কোনো ডেমো অর্ডার নেই।</td></tr>';}
+function setStatus(i,s){orders[i].status=s;render()}
+function safe(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+</script></body></html>
